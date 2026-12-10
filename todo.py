@@ -49,7 +49,7 @@ def supprimer(numero):
 def aide():  
         print(">>> TODO.py - Appli de gestion de TODO")    
         print("Usage : python todo.py <commande> [arguments]")
-        print("Commandes : ajouter <texte>, lister, terminer <numéro>, supprimer <numéro>, vider, rechercher <mot>, aide")
+        print("Commandes : ajouter <texte>, lister, terminer <numéro>, supprimer <numéro>, rechercher <mot>, aide")
 
 def rechercher(mot):
     taches = charger()
