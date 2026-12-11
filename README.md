@@ -10,4 +10,3 @@ Petit gestionnaire de tâches en ligne de commande, écrit en Python.
 
     python todo.py ajouter "Ma tâche"
     python todo.py lister
-	
