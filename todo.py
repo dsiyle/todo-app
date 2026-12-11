@@ -39,6 +39,12 @@ def terminer(numero):
     print(f"Tâche {numero} terminée.")  
     
 
+def modifier(numero, texte):
+    taches = charger()
+    taches[numero - 1]["texte"] = texte
+    sauvegarder(taches)
+    print(f"Tâche {numero} modifiée : {texte}")
+
 def supprimer(numero):
     taches = charger()
     tache = taches.pop(numero - 1)
@@ -49,7 +55,7 @@ def supprimer(numero):
 def aide():  
         print(">>> TODO.py - Appli de gestion de TODO")    
         print("Usage : python todo.py <commande> [arguments]")
-        print("Commandes : ajouter <texte>, lister, terminer <numéro>, supprimer <numéro>, rechercher <mot>, aide")
+        print("Commandes : ajouter <texte>, lister, terminer <numéro>, supprimer <numéro>, rechercher <mot>, modifier <numéro> <texte>, aide")
 
 def rechercher(mot):
     taches = charger()
@@ -72,6 +78,8 @@ def main():
         supprimer(int(sys.argv[2])) 
     elif commande == "rechercher":
         rechercher(sys.argv[2])           
+    elif commande == "modifier":
+        modifier(int(sys.argv[2]), " ".join(sys.argv[3:]))        
     elif commande == "aide":
         aide()    
     else:
